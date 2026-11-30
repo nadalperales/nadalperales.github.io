@@ -4,7 +4,7 @@ collection: publications
 category: working_papers
 permalink: /publications/organized-to-educate/
 date: 2025-01-03
-venue: "R&R, Explorations in Economic History"
+venue: "Conditionally accepted, Explorations in Economic History"
 authors: "Nadal Perales Oliver"
 paperurl: '/files/NPO_pencil_EiEH.pdf'
 ---
