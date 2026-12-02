@@ -1,5 +1,5 @@
 ---
-title: "The Pencil and the Sickle: Labor Collective Action and the Rise of Literacy in Spain"
+title: "The pencil and the sickle: Organized labor, social capital, and the rise of literacy in Spain (1860-1930)"
 collection: publications
 category: working_papers
 permalink: /publications/organized-to-educate/
