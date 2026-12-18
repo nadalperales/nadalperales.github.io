@@ -84,12 +84,12 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
+  manuscripts:
+    title: "Publications"
   working_papers:
     title: "Working Papers"
   work_in_progress:
-    title: "Work in Progress"
- # manuscripts:
- #   title: 'Journal Articles'    
+    title: "Work in Progress" 
 
 
 # Site Settings
